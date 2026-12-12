@@ -9,7 +9,7 @@
 
   const DATA = {
     title: "Vampire Lane Survival",
-    subtitle: "Unofficial fan game",
+    subtitle: "Five nights of Halloween trouble",
     arena: { w: 960, h: 600 },
     chapters: [
       { id: "tutorial", name: "TUTORIAL",    pal: "forest",   waves: 2, par: 200 },

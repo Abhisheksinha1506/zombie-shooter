@@ -4,7 +4,7 @@
 
 Five Halloween chapters of monsters, six improvised weapons and a vampire at the end.
 
-> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
+> Inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
 **Play it:** https://vampire-lane-survival.vercel.app
 

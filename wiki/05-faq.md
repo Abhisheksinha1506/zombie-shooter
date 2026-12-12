@@ -2,7 +2,7 @@
 
 ## Is this the actual Vampire Lane Survival game?
 
-No. This project is an original fan-made browser interpretation plus documentation — no original code or assets are included.
+No. This project is an original browser interpretation plus documentation — no original code or assets are included.
 
 ## How is it related to Wyrm Wall Archer?
 
