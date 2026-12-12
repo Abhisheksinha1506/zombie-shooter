@@ -1,4 +1,4 @@
-/* game.js — shell for "Dragon Shooter" remake. */
+/* game.js — shell for "Vampire Lane Survival". */
 (function () {
   "use strict";
   const view = GF_RENDER.init(document.getElementById("cv"));

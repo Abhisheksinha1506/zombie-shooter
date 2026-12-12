@@ -1,1 +1,6 @@
-zombie,horror,wii-prototype,fan-remake,browser-game,shooter,boss-fight
+boss-fight
+browser-game
+horror
+fan-game
+html5-canvas
+javascript

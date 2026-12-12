@@ -6,14 +6,8 @@ Halloween-themed chapter shooter: fixed arenas, destructible
 cover, weapon pickups, boss fights (Theatre phantom in Ghost town,
 Vampire Master in the Church), and a finale in the Spooky farm.
 
-## The fan remake
+## The
 
-`game/` reuses the wave-shooter architecture proven in the Dragon
-Shooter sibling, reskinned to the recovered Zombie Shooter
-evidence:
-
-- **Five chapters** — Tutorial → Forest → Ghost town → Church →
-  Spooky farm (boss finale), matching recovered area names.
 - **Enemy taxonomy** — shambling walkers, fast runners, flying
   witches and ring wraiths, ground spiders/snakes/knife-zombies.
 - **Bosses** — Theatre (sweeping dives) and Vampire Master

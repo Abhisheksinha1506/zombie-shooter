@@ -1,4 +1,4 @@
-/* render.js — canvas renderer for "Dragon Shooter" remake. */
+/* render.js — canvas renderer for "Vampire Lane Survival". */
 (function (root) {
   "use strict";
   const D = root.GF_DATA;
@@ -176,9 +176,9 @@ function drawPlayer(ctx, s) {
       ctx.fillStyle = "#d8ff9a";
       ctx.beginPath(); ctx.arc(AW / 2 - 8, AH * 0.29, 4, 0, 7); ctx.fill();
       ctx.beginPath(); ctx.arc(AW / 2 + 8, AH * 0.29, 4, 0, 7); ctx.fill();
-      text(ctx, "ZOMBIE", AW / 2, AH * 0.62, 64, "#8ab86a", "center", true);
-      text(ctx, "SHOOTER", AW / 2, AH * 0.72, 64, "#f0e6d2", "center", true);
-      text(ctx, "Wii prototype tribute — fan remake", AW / 2, AH * 0.8, 18, "#9a8fb0");
+      text(ctx, "VAMPIRE LANE", AW / 2, AH * 0.62, 64, "#8ab86a", "center", true);
+      text(ctx, "SURVIVAL", AW / 2, AH * 0.72, 64, "#f0e6d2", "center", true);
+      text(ctx, "Unofficial fan game", AW / 2, AH * 0.8, 18, "#9a8fb0");
       text(ctx, "click / SPACE to start · choose chapter with 1-6", AW / 2, AH * 0.88, 16, "#f0e6d2");
       ctx.restore(); return;
     }

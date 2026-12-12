@@ -1,4 +1,4 @@
-/* smoke.js — headless test for Dragon Shooter sim. Run: node tests/smoke.js */
+/* smoke.js — headless test for Wyrm Wall Archer sim. Run: node tests/smoke.js */
 "use strict";
 require("../js/data.js");
 const { createGame, step } = require("../js/sim.js");
@@ -33,7 +33,7 @@ function runChapter(idx, maxSec = 300) {
   return { s, t };
 }
 
-console.log("zombie-shooter smoke test");
+console.log("vampire-lane-survival smoke test");
 
 check("createGame boots chapter 0 with player + wave director", () => {
   const s = createGame(0);

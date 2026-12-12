@@ -1,4 +1,4 @@
-# Playtest Notes — Zombie Shooter
+# Playtest Notes — Vampire Lane Survival
 
 ## How to run
 

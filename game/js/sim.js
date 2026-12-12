@@ -1,6 +1,6 @@
-/* sim.js — pure simulation core for "Dragon Shooter" fan remake.
+/*
    Fixed-screen arena wave shooter: chapters, weapon pickups,
-   dragon-family enemies, Phoenix/Valdrab boss finale. No DOM. */
+   dragon-family enemies, Phoenix/Ashmaw boss finale. No DOM. */
 (function (root) {
   "use strict";
   const D = root.GF_DATA;

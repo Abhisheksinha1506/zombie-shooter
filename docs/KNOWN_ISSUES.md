@@ -1,4 +1,4 @@
-# Known Issues — Zombie Shooter
+# Known Issues — Vampire Lane Survival
 
 - All stats invented; destructible/active map layers not implemented.
 - Vampire Master two-form (Bat/Human) not modeled — single form.

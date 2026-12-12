@@ -1,11 +1,8 @@
-# Build Plan — Zombie Shooter
+# Build Plan — Vampire Lane Survival
 
 ## Architecture
 
-Vanilla JS static site. The sim/render/game shell is shared in
-structure with the Dragon Shooter sibling (same recovered engine
-family); data, palettes, enemy rendering, and weapon rules are
-reskinned to Zombie Shooter evidence.
+Vanilla JS static site.
 
 - `js/data.js` — 5 chapters, 6 weapons, 9 enemy types, palettes
 - `js/sim.js` — wave director, enemy AI, ranged/melee/AoE/pierce

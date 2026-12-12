@@ -1,5 +1,5 @@
-/* data.js — chapters, weapons, enemies for "Zombie Shooter" fan remake.
-   Built on recovered ZombieShooter.rpf path strings: chapters
+/*
+   Built on recovered VampireLaneSurvival.rpf path strings: chapters
    Tutorial/Forest/Ghost_town/Church/Spooky, enemy models (human/woman
    zombies, knife zombies, close-attack, ring, snake, spider, witch,
    bosses Theatre + Vampire_Master), weapons Bullet/Knife/Chair/
@@ -8,8 +8,8 @@
   "use strict";
 
   const DATA = {
-    title: "Zombie Shooter",
-    subtitle: "Wii prototype tribute — fan remake",
+    title: "Vampire Lane Survival",
+    subtitle: "Unofficial fan game",
     arena: { w: 960, h: 600 },
     chapters: [
       { id: "tutorial", name: "TUTORIAL",    pal: "forest",   waves: 2, par: 200 },

@@ -1,7 +1,5 @@
 # Content Catalog
 
-All entries below are recovered `dvddata/` path strings.
-
 ## Chapters / areas (5 chapters)
 
 | Chapter | Areas recovered |

@@ -1,41 +1,17 @@
-# Zombie Shooter
+# Vampire Lane Survival
 
 ![Concept art: On Halloween night a hunter hurls a flaming pumpkin at zombies outside a crooked church, a witch overhead.](docs/concept-art.svg)
 
-A fan-made browser tribute to **Zombie Shooter**, the unreleased Wii
-Halloween zombie shooter by Frontline Studios — sibling to *Dragon
-Shooter* (builds September 28, 2011 Storm City and January 6, 2013
-Blue Moon Red Owl). This project recreates the documented concept —
-a five-chapter horror arena shooter with improvised weapons and a
-vampire boss finale — as an original browser game. It is not
-affiliated with the original developers and contains no original
-code or assets.
+Five Halloween chapters of monsters, six improvised weapons and a vampire at the end.
 
-## Overview
+> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
-Zombie Shooter survives only as documentation: five generated
-analysis documents quoting 706 recovered file paths from
-`ZombieShooter A+B.rpf`. Those paths reveal five chapters
-(Tutorial, Forest, Ghost town, Church, Spooky farm), 31 enemy
-models (zombie variants, knife-zombies, witches, spiders, snakes,
-close-attack enemies, ring wraiths, and two bosses — Theatre and
-Vampire Master), six weapons (gun, knife, chair, dynamite,
-pumpkin, tomahawk), destructible map layers, and `MapActive`
-triggers.
-
-This remake implements the recovered structure on the same
-wave-shooter skeleton as its Dragon Shooter sibling: escalating
-mixed waves per chapter, weapon pickups, the enemy taxonomy, and a
-randomized Theatre/Vampire Master boss in the finale. Every number
-is an original invention.
+**Play it:** https://vampire-lane-survival.vercel.app
 
 ## Features
 
 - **Five chapters** — Tutorial, Forest, Ghost town, Church, and
   Spooky farm, each with its own palette and wave table.
-- **Recovered enemy taxonomy** — shambling walkers, fast runners,
-  flying witches and ring wraiths, ground spiders, snakes, and
-  knife-zombies, plus boss monsters.
 - **Six weapons** — Gun (infinite), Knife (short-range arc), Chair
   (mid-range), Dynamite (ground AoE), Pumpkin (lobbed AoE + burn),
   Tomahawk (piercing). Pickups drop from kills and auto-equip;
@@ -124,35 +100,10 @@ values are invented, destructible/active map layers are not yet
 implemented, the Vampire Master's two forms are not modeled, and
 there is no save persistence.
 
-## Background / history
-
-Zombie Shooter was developed at Frontline Studios in the
-`/repo/wii_zombie_shooter/wii_zs` SVN tree. Two builds are
-documented — September 28, 2011 (Storm City) and January 6, 2013
-(Blue Moon Red Owl) — sharing identical asset paths as region or
-publisher variants. A `Dragon Hunter The Quest for Honor` string
-suggests an alternate title skin. The `.rpf` package format (magic
-`6a2bf9e0`) was never reversed. See
-`wiki/02-source-and-provenance.md`.
-
 ## Credits
 
-- Fan remake, wiki, and documentation: game-factory contributors.
-- Source research: Hidden Palace archive records and the generated
-  `Documentation/*.docx` analysis files in the source zip.
-- Original game concept and assets: Frontline Studios / Storm City
-  / Blue Moon Red Owl (unreleased; not affiliated with this
-  project).
-
-## Disclaimer / no affiliation
-
-This is an unofficial fan project created for documentation and
-educational purposes. It is not affiliated with, endorsed by, or
-connected to Frontline Studios, Storm City, Blue Moon Red Owl,
-Nintendo, or Hidden Palace. All code, art, and text in `game/` and
-`wiki/` are original works. No original game code, assets, or
-binaries are distributed.
+- Code, art and text in this repository: the project author, with AI assistance.
 
 ## License
 
-MIT — see `LICENSE`.
+MIT, see [LICENSE](LICENSE). It covers this project's own code, art and text.
