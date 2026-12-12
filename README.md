@@ -1,5 +1,7 @@
 # Zombie Shooter
 
+![Concept art: On Halloween night a hunter hurls a flaming pumpkin at zombies outside a crooked church, a witch overhead.](docs/concept-art.svg)
+
 A fan-made browser tribute to **Zombie Shooter**, the unreleased Wii
 Halloween zombie shooter by Frontline Studios — sibling to *Dragon
 Shooter* (builds September 28, 2011 Storm City and January 6, 2013
